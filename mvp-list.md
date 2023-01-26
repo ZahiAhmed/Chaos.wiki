@@ -12,7 +12,7 @@ Discussion Chord, is a clone of the Discord text and voice messaging application
 - Users can create a their own server and given a link to invite others to join
 - Users are given a link to join an existing server
 - Users can view servers they are in
-### 4. Add friend - 2 day
+### 4. Add friend - 2 days
 - Can search for existing users by username
 - Users have a friend list
 - Users can add other users as friends to their friend list
