@@ -61,3 +61,11 @@
 - server_id references servers
 - belongs_to users
 - belongs_to servers
+# users_friends
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | bigint    | not null, primary key          |
+| user_id     | bigint    | not null, indexed, foreign key |
+| friend_id   | bigint    | not null, indexed, foreign key |
+- user_id references users
+- friend_id references users
