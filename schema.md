@@ -8,10 +8,12 @@
 | session_token   | string    | not null, unique, indexed |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+
 - index on username, unique: true
 - index on session_token, unique: true
 - has_many servers
 - has_many friends
+
 
 # servers
 ---
@@ -22,11 +24,14 @@
 | owner_id     | bigint    | not null, indexed, foreign key|
 | created_at   | datetime  | not null                      |
 | updated_at   | datetime  | not null                      |
+
 - owner_id references users
 - belongs_to owner
 - has_many members
 - has_many voice_channels
 - has_many text_channels
+
+
 # text_channels
 ---
 | Column Name | Data Type | Details                        |
@@ -36,19 +41,25 @@
 | server_id   | bigint    | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
 - server_id references servers
 - belongs_to server
+
+
 # voice_channels
 ---
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
-| room_name   | string    | not null                       |
+| name        | string    | not null                       |
 | server_id   | bigint    | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
 - server_id references servers
 - belongs_to server
+
+
 # users_servers
 ---
 | Column Name | Data Type | Details                        |
@@ -57,15 +68,19 @@
 | member_id   | bigint    | not null, indexed, foreign key |
 | server_id   | bigint    | not null, indexed, foreign key |
 | owner       | boolean   | not null                       |
+
 - member_id references users
 - server_id references servers
 - belongs_to users
 - belongs_to servers
+
+
 # users_friends
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
 | user_id     | bigint    | not null, indexed, foreign key |
 | friend_id   | bigint    | not null, indexed, foreign key |
+
 - user_id references users
 - friend_id references users
