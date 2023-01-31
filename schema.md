@@ -94,6 +94,8 @@
 | user_id     | bigint    | not null, indexed, foreign key |
 | channel_id  | bigint    | not null, indexed, foreign key |
 | server_id   | bigint    | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
 - user_id references users
 - channel_id references text_channels
