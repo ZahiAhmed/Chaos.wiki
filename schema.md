@@ -84,3 +84,17 @@
 
 - user_id references users
 - friend_id references users
+
+
+# messages
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | bigint    | not null, primary key          |
+| text        | text      | not null                       |
+| user_id     | bigint    | not null, indexed, foreign key |
+| channel_id  | bigint    | not null, indexed, foreign key |
+| server_id   | bigint    | not null, indexed, foreign key |
+
+- user_id references users
+- channel_id references text_channels
+- server_id references servers
