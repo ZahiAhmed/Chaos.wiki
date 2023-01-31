@@ -98,3 +98,6 @@
 - user_id references users
 - channel_id references text_channels
 - server_id references servers
+- belongs_to user
+- belongs_to channel
+- belongs_to server
