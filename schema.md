@@ -13,6 +13,8 @@
 - index on session_token, unique: true
 - has_many servers
 - has_many friends
+- has_many messages
+- has_many owned_servers
 
 
 # servers
@@ -30,6 +32,7 @@
 - has_many members
 - has_many voice_channels
 - has_many text_channels
+- has_many messages
 
 
 # text_channels
@@ -44,6 +47,7 @@
 
 - server_id references servers
 - belongs_to server
+- has_many messages
 
 
 # voice_channels
@@ -84,6 +88,7 @@
 
 - user_id references users
 - friend_id references users
+- belongs_to users
 
 
 # messages
