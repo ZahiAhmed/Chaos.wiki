@@ -64,7 +64,7 @@
 - belongs_to server
 
 
-# users_servers
+# server_members
 ---
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
