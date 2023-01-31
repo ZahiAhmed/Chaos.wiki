@@ -129,10 +129,10 @@
         }
     },
     errors: {
-        login: ["Incorrect username or password"]
-        serverName: ["Server must have name"]
-        textChannelTopic: ["Channel must have a topic"]
+        login: ["Incorrect username or password"],
+        serverName: ["Server must have name"],
+        textChannelTopic: ["Channel must have a topic"],
         voiceChannelName: ["Channel must have a name"]
-    }
+    },
     session: {currentUserId: 1}
 }
