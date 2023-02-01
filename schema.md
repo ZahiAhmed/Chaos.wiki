@@ -79,7 +79,7 @@
 - belongs_to servers
 
 
-# users_friends
+# friendships
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
