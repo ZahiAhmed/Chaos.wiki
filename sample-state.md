@@ -110,7 +110,7 @@
                 owner: true
             }
         },
-        usersFriends: {
+        friendships: {
             1: {
                 id: 1,
                 userId: 1,
