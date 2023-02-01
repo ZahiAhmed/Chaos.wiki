@@ -1,0 +1,23 @@
+# Frontend Routes
+
+- `/`
+    - `Home`
+- `/login`
+    - `SessionForm`
+- `/signup`
+    - `SessionForm`
+- `/users/:userId`
+    - `friendListComponent`
+    - `serverListComponent`
+- `/users/:userId/:friendId`
+    - `serverListComponent`
+    - `chatComponent`
+- `/servers/:serverId`
+    - `serverListComponent`
+    - `channelListComponent`
+    - `membersListComponent`
+- `/servers/:serverId/:channelId`
+    - `serverListComponent`
+    - `channelListComponent`
+    - `membersListComponent`
+    - `chatComponent`
