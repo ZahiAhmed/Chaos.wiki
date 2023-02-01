@@ -1,7 +1,5 @@
 # Schema
---
 ## users
---
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | bigint    | not null, primary key     |
@@ -20,7 +18,6 @@
 
 
 ## servers
---
 | Column Name  | Data Type | Details                       |
 |--------------|-----------|-------------------------------|
 | id           | bigint    | not null, primary key         |
@@ -38,7 +35,6 @@
 
 
 ## text_channels
---
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
@@ -53,7 +49,6 @@
 
 
 ## voice_channels
---
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
@@ -67,7 +62,6 @@
 
 
 ## server_members
---
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
@@ -82,7 +76,6 @@
 
 
 ## friendships
---
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
@@ -95,7 +88,6 @@
 
 
 ## messages
---
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
