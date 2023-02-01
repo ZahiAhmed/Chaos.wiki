@@ -1,4 +1,6 @@
-# users
+# Schema
+---
+## users
 ---
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
@@ -17,7 +19,7 @@
 - has_many owned_servers
 
 
-# servers
+## servers
 ---
 | Column Name  | Data Type | Details                       |
 |--------------|-----------|-------------------------------|
@@ -35,7 +37,7 @@
 - has_many messages
 
 
-# text_channels
+## text_channels
 ---
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -50,7 +52,7 @@
 - has_many messages
 
 
-# voice_channels
+## voice_channels
 ---
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -64,7 +66,7 @@
 - belongs_to server
 
 
-# server_members
+## server_members
 ---
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -79,7 +81,7 @@
 - belongs_to servers
 
 
-# friendships
+## friendships
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
@@ -91,7 +93,7 @@
 - belongs_to users
 
 
-# messages
+## messages
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null, primary key          |
